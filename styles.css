@@ -1,0 +1,43 @@
+/* Untuk style general */
+.body{
+    display: grid;
+    height: 100vh;
+
+    grid-template-columns: 1fr 4fr;
+
+    grid-template-rows: 2fr 2fr 2fr;
+
+    grid-template-areas:
+        "header header header"
+        "main-article main-article main-article"
+        "footer footer footer";
+
+    gap: 4px;
+    min-height: 100vh;
+}
+
+.page-header{
+    grid-area: header;
+    background-color: aquamarine;
+    padding: 1em;
+}
+
+.main-article{
+    grid-area: main-article;
+    background-color: lightcoral;
+    padding: 20px;
+}
+
+.page-footer{
+    grid-area: page-footer;
+    background-color: palevioletred;
+    padding: 10px;
+}
+
+#gambarartikel{
+    float: left;
+    margin: 0 15px 10px 0;
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
